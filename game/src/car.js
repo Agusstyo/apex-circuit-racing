@@ -40,6 +40,7 @@ export function createCar(spec, driverName, isPlayer) {
     color: spec.bodyColor,
     accent: spec.accentColor,
     silhouette: spec.silhouette,
+    bodyStyle: spec.bodyStyle === 1 ? 1 : 0,
     length: spec.length || 38,
     width: spec.width || 19,
     radius: 16,
@@ -72,6 +73,9 @@ export function placeCarOnGrid(car, track, slot) {
   car.wrongWay = false;
   car.wrongWayTimer = 0;
   car.drifting = false;
+  car.smokeAccumulator = 0;
+  car.lastSkidX = undefined;
+  car.lastSkidY = undefined;
   return car;
 }
 

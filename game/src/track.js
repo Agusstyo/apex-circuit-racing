@@ -9,6 +9,7 @@ export const TRACK_DEFS = [
     id: 'harbor',
     name: 'HARBOR LOOP',
     tagline: 'Flowing bayside sweepers',
+    difficulty: 'EASY · FLOWING',
     theme: 'harbor',
     startPoint: [1026, 1177],
     points: [
@@ -21,6 +22,7 @@ export const TRACK_DEFS = [
     id: 'canyon',
     name: 'CANYON GP',
     tagline: 'Hairpin: brake early or slide wide',
+    difficulty: 'MEDIUM · TECHNICAL',
     theme: 'canyon',
     startPoint: [864, 1172],
     points: [
@@ -28,6 +30,20 @@ export const TRACK_DEFS = [
       [1985, 565], [1745, 475], [1545, 625], [1377, 837], [1121, 810],
       [972, 581], [1026, 351], [756, 257], [459, 351], [311, 635],
       [297, 864],
+    ],
+  },
+  {
+    id: 'neon',
+    name: 'NEON BAY',
+    tagline: 'Night city: lamps, hairpins, headlights',
+    difficulty: 'HARD · NIGHT CITY',
+    theme: 'neon',
+    startPoint: [900, 1120],
+    points: [
+      [380, 1000], [700, 1120], [1100, 1120], [1500, 1000], [1850, 1050],
+      [2000, 800], [1750, 600], [1500, 650], [1350, 450], [1550, 280],
+      [1200, 260], [950, 420], [750, 300], [500, 350], [380, 600],
+      [550, 800],
     ],
   },
 ];
@@ -168,6 +184,7 @@ export function buildTrack(def) {
     id: def.id,
     name: def.name,
     theme: def.theme,
+    difficulty: def.difficulty || 'MEDIUM',
     samples,
     count: n,
     spacing,

@@ -86,6 +86,27 @@ export const PLAYER_CARS = [
   },
 ];
 
+// Paint shop: eight liveries the player can put on any of the three cars.
+// The rival field already spans most of these hues, so the grid always
+// reads as a varied pack whichever paint the player picks.
+export const PLAYER_COLORS = [
+  { name: 'CYAN', bodyColor: '#17b6c9', accentColor: '#e8fbff' },
+  { name: 'ORANGE', bodyColor: '#f2762e', accentColor: '#fff3e2' },
+  { name: 'LIME', bodyColor: '#58b368', accentColor: '#eaffea' },
+  { name: 'CRIMSON', bodyColor: '#e5484d', accentColor: '#ffe9e9' },
+  { name: 'VIOLET', bodyColor: '#7c5cd6', accentColor: '#efe9ff' },
+  { name: 'GOLD', bodyColor: '#f2c230', accentColor: '#3a2f10' },
+  { name: 'ROYAL', bodyColor: '#3e7bfa', accentColor: '#e6efff' },
+  { name: 'MAGENTA', bodyColor: '#e04fa8', accentColor: '#ffe9f6' },
+];
+
+// Two body styles drawn by render.js: 0 = big rear wing + diffuser,
+// 1 = clean classic tail with a chrome stripe and no wing.
+export const BODY_STYLES = [
+  { name: 'SPOILER', tagline: 'Big wing, planted rear' },
+  { name: 'CLASSIC', tagline: 'Clean tail, retro stripe' },
+];
+
 export const RIVAL_DRIVERS = [
   { name: 'MIRA', skill: 0.985, aggression: 0.7, lane: -14, bodyColor: '#e5484d', accentColor: '#ffe9e9', silhouette: 1 },
   { name: 'KOBO', skill: 0.965, aggression: 0.45, lane: 12, bodyColor: '#7c5cd6', accentColor: '#efe9ff', silhouette: 0 },
@@ -102,14 +123,14 @@ export const RUBBER_BAND = {
 
 export const DRIFT = {
   lateralThreshold: 52,
-  smokeRate: 90,
+  smokeRate: 110,
   skidMinSpeed: 90,
 };
 
 export const FEEL = {
   cameraShakeDecay: 1.4,
-  scrapeShake: 0.22,
-  collisionShake: 0.3,
+  scrapeShake: 0.24,
+  collisionShake: 0.38,
   brakeLightColor: '#ff3b30',
   exhaustColor: '#ffb03a',
 };
