@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Apex Circuit — top-down circuit racer</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #0b0f16; }
+  body { display: flex; align-items: center; justify-content: center; }
+  #game { display: block; width: 100vw; height: 100vh; object-fit: contain; touch-action: none; background: #0b0f16; }
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+</style>
+</head>
+<body>
+<canvas id="game" aria-label="Apex Circuit: a top-down circuit racing game. Choose a car and a track, then race three laps against five rivals with the arrow keys or WASD."></canvas>
+<noscript><p style="color:#ffffff;font-family:Arial,sans-serif;text-align:center;padding:24px">Apex Circuit needs JavaScript enabled to race.</p></noscript>
+<p id="status" role="status" aria-live="polite"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
